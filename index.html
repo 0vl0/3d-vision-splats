@@ -1,0 +1,23 @@
+<!doctype html><html lang=en><meta charset=utf-8>
+<meta name=viewport content="width=device-width, initial-scale=1">
+<title>3D Vision &amp; Gaussian Splatting</title>
+<meta name=description content="Interactive lessons in camera geometry, quaternion rotations, Gaussian covariance and the algebra behind them.">
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1100px;padding:4vh 5vw;color:#f7f3e7;background:#10171e;font:17px/1.5 system-ui}header{display:grid;grid-template-columns:55% 45%;align-items:center;margin-bottom:4vh}h1{font:normal clamp(40px,5.4vw,70px)/1.07 Georgia;letter-spacing:-.04em;margin:20px 0}em{color:#8ce5cd}small,b{font:13px monospace;letter-spacing:.1em;color:#8ce5cd}p{color:#b5c5ce;margin:5px 0;max-width:42ch}svg{width:100%;height:auto}a{color:inherit;text-decoration:none;display:grid;grid-template-columns:68px 1fr auto;align-items:center;gap:12px;padding:23px 10px;border-top:1px solid #354550}a:hover,a:focus-visible{background:#1b2b35}a p{max-width:none;font-size:16px}strong{font:normal 28px Georgia}span{font-size:26px;color:#ffce85}footer{margin:28px 0;color:#9eafbf;font-size:14px}
+@media(max-width:720px){header{display:block;margin:0}svg{display:block;max-height:180px}a{grid-template-columns:30px 1fr auto;gap:7px;padding:17px 0}strong{font-size:23px}a p{font-size:15px}}
+</style>
+<header><div><small>INTERACTIVE NOTES　/　01–03</small>
+<h1>3D Vision <em>&amp;</em><br>Gaussian Splatting</h1>
+<p>Trace a pixel into a scene, rotate a 3D Gaussian and see how it lands on the image plane.</p></div>
+<svg viewBox="0 0 430 280" role=img aria-label="A wireframe ellipsoid projects to a glowing elliptical Gaussian">
+<defs><radialGradient id=g><stop stop-color="#ffe4ac"/><stop offset=".35" stop-color="#ffbf64" stop-opacity=".75"/><stop offset="1" stop-color="#ed9731" stop-opacity="0"/></radialGradient></defs>
+<g stroke="#45606c" fill="none"><path d="M25 214 215 145 409 200 215 270Z M120 180 312 235 M313 173 119 242 M215 145V270" opacity=".65"/><path d="M100 121V223 M327 53V192 M215 87V207" stroke-dasharray="4 6"/></g>
+<g transform="translate(214 205) rotate(-8)"><ellipse rx="159" ry="47" fill="url(#g)"/><ellipse rx="101" ry="28" fill="none" stroke="#ffd28c"/></g>
+<g transform="translate(214 87) rotate(-17)" stroke="#80e4ce" fill="none">
+<ellipse rx="120" ry="54"/><ellipse rx="120" ry="36"/><ellipse rx="120" ry="15"/>
+<ellipse rx="18" ry="54"/><ellipse cx="-46" rx="16" ry="49"/><ellipse cx="46" rx="16" ry="49"/><ellipse cx="-86" rx="11" ry="37"/><ellipse cx="86" rx="11" ry="37"/><path d="M-120 0H120" stroke="#ffce85" stroke-width="2"/></g></svg></header>
+<main>
+<a href="vision.html"><b>01</b><div><strong>Camera geometry</strong><p>Explore nine scenes from the pinhole camera to epipolar geometry.</p></div><span>→</span></a>
+<a href="quaternions.html"><b>02</b><div><strong>From quaternions to a Gaussian splat</strong><p>Change the principal axes and watch the projected ellipse and rotation gradient respond.</p></div><span>→</span></a>
+<a href="fields.html"><b>03</b><div><strong>Beyond the complex numbers</strong><p>Optional algebra chapter · Explore quadratic roots and prove why Hamilton’s quaternions arise.</p></div><span>→</span></a>
+</main><footer>Start with camera geometry or jump straight to the splat lab. Each lesson runs in your browser.</footer></html>
